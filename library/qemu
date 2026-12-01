@@ -1,39 +1,17 @@
-# this file is generated via https://github.com/tianon/docker-qemu/blob/6fe3e83db3966a8fe318d93c25350f11777c3f09/generate-stackbrew-library.sh
+# this file is generated via https://github.com/tianon/docker-qemu/blob/0c2993251a67b2abdefbbfd8f5b24555c082d944/generate-stackbrew-library.sh
 
 Maintainers: Tianon Gravi <admwiggin@gmail.com> (@tianon)
 GitRepo: https://github.com/tianon/docker-qemu.git
 
-Tags: 10.0.15, 10.0, 10.0.15-trixie, 10.0-trixie
+Tags: 10.0.16, 10.0, 10, 10.0.16-trixie, 10.0-trixie, 10-trixie
 Architectures: amd64
-GitCommit: b767924ebb3660f3adc85dbcf5169582721382ee
+GitCommit: cd8598cd750e98f3614d51b9dc60b63c20f2aad7
 Directory: 10.0
 
-Tags: 10.0.15-native, 10.0-native, 10.0.15-native-trixie, 10.0-native-trixie
+Tags: 10.0.16-native, 10.0-native, 10-native, 10.0.16-native-trixie, 10.0-native-trixie, 10-native-trixie
 Architectures: amd64, arm32v7, arm64v8, riscv64
-GitCommit: b767924ebb3660f3adc85dbcf5169582721382ee
+GitCommit: cd8598cd750e98f3614d51b9dc60b63c20f2aad7
 Directory: 10.0
-File: Dockerfile.native
-
-Tags: 10.1.5, 10.1, 10.1.5-trixie, 10.1-trixie
-Architectures: amd64
-GitCommit: 1d778d057b5454aaba573cc0d487ee6251db1c2e
-Directory: 10.1
-
-Tags: 10.1.5-native, 10.1-native, 10.1.5-native-trixie, 10.1-native-trixie
-Architectures: amd64, arm32v7, arm64v8, riscv64
-GitCommit: 1d778d057b5454aaba573cc0d487ee6251db1c2e
-Directory: 10.1
-File: Dockerfile.native
-
-Tags: 10.2.4, 10.2, 10, 10.2.4-trixie, 10.2-trixie, 10-trixie
-Architectures: amd64
-GitCommit: 821b34e3ad824a94345f0a34a85c9d31699a07ea
-Directory: 10.2
-
-Tags: 10.2.4-native, 10.2-native, 10-native, 10.2.4-native-trixie, 10.2-native-trixie, 10-native-trixie
-Architectures: amd64, arm32v7, arm64v8, riscv64
-GitCommit: 821b34e3ad824a94345f0a34a85c9d31699a07ea
-Directory: 10.2
 File: Dockerfile.native
 
 Tags: 11.0.5, 11.0, 11.0.5-trixie, 11.0-trixie
@@ -47,13 +25,24 @@ GitCommit: b767924ebb3660f3adc85dbcf5169582721382ee
 Directory: 11.0
 File: Dockerfile.native
 
-Tags: 11.1.3, 11.1, 11, latest, 11.1.3-trixie, 11.1-trixie, 11-trixie, trixie
+Tags: 11.1.4, 11.1, 11, latest, 11.1.4-trixie, 11.1-trixie, 11-trixie, trixie
 Architectures: amd64
-GitCommit: b767924ebb3660f3adc85dbcf5169582721382ee
+GitCommit: cd8598cd750e98f3614d51b9dc60b63c20f2aad7
 Directory: 11.1
 
-Tags: 11.1.3-native, 11.1-native, 11-native, native, 11.1.3-native-trixie, 11.1-native-trixie, 11-native-trixie, native-trixie
+Tags: 11.1.4-native, 11.1-native, 11-native, native, 11.1.4-native-trixie, 11.1-native-trixie, 11-native-trixie, native-trixie
 Architectures: amd64, arm32v7, arm64v8, riscv64
-GitCommit: b767924ebb3660f3adc85dbcf5169582721382ee
+GitCommit: cd8598cd750e98f3614d51b9dc60b63c20f2aad7
 Directory: 11.1
+File: Dockerfile.native
+
+Tags: 11.2.0-rc2, 11.2-rc, 11.2.0-rc2-trixie, 11.2-rc-trixie
+Architectures: amd64
+GitCommit: ebfd7ffcb5cacad6285fbfc1cc4904074cf98e0d
+Directory: 11.2-rc
+
+Tags: 11.2.0-rc2-native, 11.2-rc-native, 11.2.0-rc2-native-trixie, 11.2-rc-native-trixie
+Architectures: amd64, arm32v7, arm64v8, riscv64
+GitCommit: ebfd7ffcb5cacad6285fbfc1cc4904074cf98e0d
+Directory: 11.2-rc
 File: Dockerfile.native
