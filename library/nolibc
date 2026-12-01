@@ -2,6 +2,6 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
 
-Tags: linux-7.3.6, latest
-GitCommit: b9704b1739ddc796f16b3076be3ddfdf382d3e17
+Tags: linux-7.3.7, latest
+GitCommit: abba2117267e3a281dcae5d0faaba4fa1d976bd5
 Directory: nolibc
