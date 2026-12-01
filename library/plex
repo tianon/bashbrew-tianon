@@ -1,7 +1,7 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 1.43.5.11079-b3b13e506-media-server, 1.43.5.11079-media-server, 1.43.5-media-server, 1.43-media-server, 1-media-server, media-server
-GitCommit: f3c40f0fa5bed0bf02ae9f9032d39d5b8c5237e8
+Tags: 1.43.6.11212-fa660d0cd-media-server, 1.43.6.11212-media-server, 1.43.6-media-server, 1.43-media-server, 1-media-server, media-server
+GitCommit: 5e0f3384f71f3024d2c448b126544dac574a3da7
 Directory: plex/media-server
 Architectures: amd64, arm32v7, arm64v8, i386

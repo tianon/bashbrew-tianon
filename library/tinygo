@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 0.44.0, 0.44, 0, latest
-GitCommit: 390030013f97784d9c172e806fd3925ac16543d2
+Tags: 0.45.0, 0.45, 0, latest
+GitCommit: 09888314935814f9cabac55a08defba0712cbb1d
 Directory: tinygo

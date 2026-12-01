@@ -1,7 +1,7 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 3.11.0, 3.11, 3, latest
-GitCommit: 7f01cf74515bf1dcf6c964659b4810a13c6b5264
+Tags: 3.12.0, 3.12, 3, latest
+GitCommit: 99403a47bdc1b134e8ae7c7cc1103713ed3fabf6
 Directory: vultr-cli
 Architectures: amd64, arm32v6, arm32v7, arm64v8

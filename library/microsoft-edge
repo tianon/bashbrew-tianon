@@ -5,10 +5,10 @@ Tags: 158.0.4370.45-1-stable, 158.0.4370.45-stable, 158.0.4370-stable, 158.0-sta
 GitCommit: 29c08b23be865c12fa7a8576b2196c12e2d36bd5
 Directory: microsoft-edge/stable
 
-Tags: 159.0.4402.13-1-beta, 159.0.4402.13-beta, 159.0.4402-beta, 159.0-beta, 159-beta, beta
-GitCommit: 6ed67e8246aebaec80d2c8a50a3b63847e470a43
+Tags: 159.0.4402.36-1-beta, 159.0.4402.36-beta, 159.0.4402-beta, 159.0-beta, 159-beta, beta
+GitCommit: 868339c70055f0ab9d7e62496671c633b7f302a9
 Directory: microsoft-edge/beta
 
-Tags: 160.0.4416.0-1-dev, 160.0.4416.0-dev, 160.0.4416-dev, 160.0-dev, 160-dev, dev
-GitCommit: 0da8cf72969641544b1b491030749bc94bbe3cf2
+Tags: 160.0.4435.0-1-dev, 160.0.4435.0-dev, 160.0.4435-dev, 160.0-dev, 160-dev, dev
+GitCommit: 717dcfbcd65145bb6c96c935a4f826be5ffca059
 Directory: microsoft-edge/dev
