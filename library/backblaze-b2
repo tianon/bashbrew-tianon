@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 5.0.3, 5.0, 5, latest
-GitCommit: 0f14ecd972201490ea928b3b8445d9f7065bbe4c
+Tags: 5.0.4, 5.0, 5, latest
+GitCommit: 3cce012707a374c7ccd04b2e32bfb3e739436637
 Directory: backblaze-b2
