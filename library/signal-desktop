@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 8.36.0, 8.36, 8, latest
-GitCommit: 23f483dc8fc8b1565b63e30735c35e4c93f400d4
+Tags: 8.37.0, 8.37, 8, latest
+GitCommit: ba64ba270c2295e404e05489966614adf39dc90d
 Directory: signal-desktop

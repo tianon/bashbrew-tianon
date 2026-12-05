@@ -1,8 +1,8 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 158.0.4370.45-1-stable, 158.0.4370.45-stable, 158.0.4370-stable, 158.0-stable, 158-stable, stable
-GitCommit: 29c08b23be865c12fa7a8576b2196c12e2d36bd5
+Tags: 158.0.4370.61-1-stable, 158.0.4370.61-stable, 158.0.4370-stable, 158.0-stable, 158-stable, stable
+GitCommit: 95f613eb057919f14409c5cf54d4f95efd1d6921
 Directory: microsoft-edge/stable
 
 Tags: 159.0.4402.36-1-beta, 159.0.4402.36-beta, 159.0.4402-beta, 159.0-beta, 159-beta, beta
