@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 2.14.1, 2.14, 2, latest
-GitCommit: 9be11694c79a02506777fef92b87fefcbfc861b7
+Tags: 2.15.0, 2.15, 2, latest
+GitCommit: a41e0dbecadcbcd55f37ef2fb62c7959d2cca955
 Directory: beets

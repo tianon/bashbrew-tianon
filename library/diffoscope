@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 340, latest
-GitCommit: f309a0385afb286f8024c53ac1f6f4d44d1f34aa
+Tags: 341, latest
+GitCommit: b3b0fa249530096bc91676ac93d0604014e7e956
 Directory: diffoscope
