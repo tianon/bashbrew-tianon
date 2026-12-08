@@ -18,7 +18,7 @@ GitCommit: daa6f6100b175f1503795acc4bd04198d9e3fd7f
 Directory: 2-rc
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
 
-Tags: 2.1.7, 2.1, 2, latest
-GitCommit: ec1214d9d36d80c402feaa4130ba6c0442d3c943
+Tags: 2.2.0, 2.2, 2, latest
+GitCommit: 49ee75ea05d79fab45ca733321f94a37851306ff
 Directory: 2
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
