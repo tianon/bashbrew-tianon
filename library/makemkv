@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 2.0.0, 2.0, 2, latest
-GitCommit: cf8f9d85c83606d40cde863f8516f8ddf846eb20
+Tags: 2.1.0, 2.1, 2, latest
+GitCommit: d610bbd22dadda652749e9acb72fc2c166431171
 Directory: makemkv
