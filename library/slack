@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 4.53.292, 4.53, 4, latest
-GitCommit: 455164b049a2937f2bff6ee26f32846fd38a1ced
+Tags: 4.53.304, 4.53, 4, latest
+GitCommit: ef35858ad3a83e313d991f19601daee122bbec87
 Directory: slack
