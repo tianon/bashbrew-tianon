@@ -1,8 +1,8 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 3.16.0, 3.16, 3, latest
-GitCommit: c4dab00de2bfb8cfdd390f528f3748f3004aea70
+Tags: 3.17.0, 3.17, 3, latest
+GitCommit: 85c2400fec9cd37f6c954a2f78bb33c177b1a404
 Directory: prometheus
 
 Tags: alertmanager-0.35.1, alertmanager-0.35, alertmanager-0, alertmanager
