@@ -2,15 +2,15 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
 Tags: 3.17.0, 3.17, 3, latest
-GitCommit: 85c2400fec9cd37f6c954a2f78bb33c177b1a404
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: prometheus
 
 Tags: alertmanager-0.35.1, alertmanager-0.35, alertmanager-0, alertmanager
-GitCommit: c16f54350b1e19e127ab686eba5f7815ab44ef87
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: prometheus/alertmanager
 
 Tags: blackbox-exporter-0.30.0, blackbox-exporter-0.30, blackbox-exporter-0, blackbox-exporter
-GitCommit: 6b2b55014ef832cc8f78b2363d3474bdf42c040c
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: prometheus/blackbox-exporter
 
 Tags: node-exporter-1.13.1, node-exporter-1.13, node-exporter-1, node-exporter

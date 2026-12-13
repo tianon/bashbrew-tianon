@@ -6,7 +6,7 @@ GitCommit: 74195448a2fcaadab55031f12ece64a0f77c7cbb
 Directory: network-toolbox/debian
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
 
-Tags: alpine, alpine3.23
-GitCommit: f4db9bd6ad3211d78be3e120c3bc6be6ad7174f6
+Tags: alpine, alpine3.25
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: network-toolbox/alpine
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x

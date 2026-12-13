@@ -2,6 +2,6 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
 Tags: 0.8.15, 0.8, 0, latest
-GitCommit: e631deef6f6f2949aaeed06d8b029c036134dc11
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: toybox
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x

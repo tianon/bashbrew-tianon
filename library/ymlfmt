@@ -2,5 +2,5 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
 Tags: latest
-GitCommit: 100548fe62037f0c1b11a7683f1c33824ba63035
+GitCommit: 591c2a9ddf41cf4c0621ce25513b7104db89f46a
 Directory: ymlfmt
