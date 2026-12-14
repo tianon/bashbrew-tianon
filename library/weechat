@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 4.10.5-1, 4.10.5, 4.10, 4, latest
-GitCommit: e436bfb1b952067f9bc9d050470dba01b07ae36e
+Tags: 4.10.6-1, 4.10.6, 4.10, 4, latest
+GitCommit: 728effcf55424966ed9dbb8c49d89e52aec3e31a
 Directory: weechat
