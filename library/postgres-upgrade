@@ -18,6 +18,10 @@ Tags: 15-to-19
 Directory: 15-to-19
 Architectures: amd64, arm64v8
 
+Tags: 14-to-19
+Directory: 14-to-19
+Architectures: amd64, arm64v8
+
 Tags: 17-to-18
 Directory: 17-to-18
 Architectures: amd64
