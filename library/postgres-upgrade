@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/docker-postgres-upgrade.git
-GitCommit: d8b04e8ee328c5d42eb15959a9e8d59cfa9aa54b
+GitCommit: 9c29115f610cc26ad84ac26688c87314a246597d
 
 Tags: 18-to-19
 Directory: 18-to-19
@@ -16,10 +16,6 @@ Architectures: amd64, arm64v8
 
 Tags: 15-to-19
 Directory: 15-to-19
-Architectures: amd64, arm64v8
-
-Tags: 14-to-19
-Directory: 14-to-19
 Architectures: amd64, arm64v8
 
 Tags: 17-to-18
