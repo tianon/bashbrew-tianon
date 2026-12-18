@@ -1,9 +1,9 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/debuerreotype/debuerreotype.git
 
-Tags: 0.17, latest
-GitFetch: refs/tags/0.17
-GitCommit: 308cd89b8f84045d51f7e7f78d9e7ee98c1ab92a
+Tags: 0.18, latest
+GitFetch: refs/tags/0.18
+GitCommit: 7525a593620ea89372e4c492a61c009849f8c1be
 
 Tags: master
-GitCommit: 7fff4adce2ccdc40d04966b073635402c7ae0a8c
+GitCommit: 3810b6ea2f2921943bd98a65b7e1df5e466f5c31

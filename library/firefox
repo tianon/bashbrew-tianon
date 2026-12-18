@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 162.0, 162, latest
-GitCommit: f30b2253a874ac3427121d605496ecc3d0b7774d
+Tags: 162.0.1, 162.0, 162, latest
+GitCommit: 2c4515a0c6cb3047339bafb4668a492e9e0fe804
 Directory: firefox
