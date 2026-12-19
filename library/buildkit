@@ -2,7 +2,7 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 GitCommit: 8eff87c9982ee1062bdae090ade947815d46b59f
 Directory: buildkit
-Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
+Architectures: amd64, riscv64
 Builder: buildkit
 
 Tags: 0.35.2, 0.35, 0, latest
