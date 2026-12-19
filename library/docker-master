@@ -2,7 +2,7 @@ Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
 Tags: latest, dind
-GitCommit: ee9a9879cf18830e40da42b907bbcf9b6840d66f
+GitCommit: f4acb0245a97194b40ee9183917ad0193c199bf2
 Directory: docker-master
 
 Tags: containerd
