@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 0.16.29, 0.16, 0, latest
-GitCommit: b2bf07da846d7ba799bef27a6e1e5a4f13cf11d4
+Tags: 0.16.30, 0.16, 0, latest
+GitCommit: 8ba53cc5770d74fd4ca1b40a317a91e916b23cc2
 Directory: rtorrent

@@ -1,6 +1,6 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
-GitCommit: 131fd2601fd612393a6c781cb91a3d651c1019ab
+GitCommit: ab85187c1a6a3db118fcc421e2814f31b6010bf1
 Directory: containerd
 
 Tags: 2.4.3, 2.4, 2, latest
