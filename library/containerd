@@ -1,9 +1,9 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
-GitCommit: ab85187c1a6a3db118fcc421e2814f31b6010bf1
+GitCommit: ab74905fdac17734e06609e80398e73097e36b85
 Directory: containerd
 
-Tags: 2.4.3, 2.4, 2, latest
+Tags: 2.4.4, 2.4, 2, latest
 Architectures: amd64, arm64v8, ppc64le, riscv64, s390x
 
 Tags: 1.7.36, 1.7, 1, 1.7.36-c8dind, 1.7-c8dind, 1-c8dind

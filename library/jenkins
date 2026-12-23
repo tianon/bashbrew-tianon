@@ -1,8 +1,8 @@
 Maintainers: Tianon Gravi <tianon@tianon.xyz> (@tianon)
 GitRepo: https://github.com/tianon/dockerfiles.git
 
-Tags: 2.595, 2, weekly, latest
-GitCommit: edf5385b01648be21c6968ef3ea62cda3032cda0
+Tags: 2.596, 2, weekly, latest
+GitCommit: 4b4848b9fb1f8eb74f65b831514c0502b76a7648
 Directory: jenkins/weekly
 
 Tags: 2.580.3-lts, 2.580-lts, 2-lts, lts
